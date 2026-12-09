@@ -1,4 +1,5 @@
-# Dependency updates as PRs. CI installs with --ignore-scripts, so a PR's
+# Dependency updates as PRs, each assigned so GitHub emails the assignee
+# (assignment counts as participating). CI installs with --ignore-scripts, so a PR's
 # new packages never run install scripts.
 #
 # cooldown: routine updates wait 7 days after a release is published, so a
@@ -12,6 +13,7 @@ updates:
     schedule:
       interval: weekly
       day: monday
+    assignees: [tresperanze]
     cooldown:
       default-days: 7
     groups:
@@ -23,6 +25,7 @@ updates:
     schedule:
       interval: weekly
       day: monday
+    assignees: [tresperanze]
     cooldown:
       default-days: 7
     groups:
@@ -36,8 +39,24 @@ updates:
     schedule:
       interval: weekly
       day: monday
+    assignees: [tresperanze]
     cooldown:
       default-days: 7
     groups:
       actions:
+        patterns: ["*"]
+
+  # Providers in infra/terraform (aws, archive). Dependabot bumps the lock
+  # file within the version constraints in main.tf; nothing changes in AWS
+  # until someone runs a plan and apply.
+  - package-ecosystem: terraform
+    directory: /infra/terraform
+    schedule:
+      interval: weekly
+      day: monday
+    assignees: [tresperanze]
+    cooldown:
+      default-days: 7
+    groups:
+      terraform:
         patterns: ["*"]
