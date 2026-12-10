@@ -5,13 +5,13 @@ These Terms of Service ("Terms") are a legally binding agreement between you ("y
 These Terms govern your access to and use of:
 
 - our website at [heirdock.com](https://heirdock.com) (the "Website"); and
-- the HeirDock application on the web at [app.heirdock.com](https://app.heirdock.com) and in the HeirDock app for Android, and any related services, features, tools, and APIs (collectively, the "Platform").
+- the HeirDock application on the web at [app.heirdock.com](https://app.heirdock.com) and in the HeirDock apps for iPhone and Android, and any related services, features, tools, and APIs (collectively, the "Platform").
 
 The Website and the Platform together are the "Services." By creating an account, accessing, or using the Services, you agree to be bound by these Terms. If you do not agree with these Terms, you must not access or use the Services.
 
 In Sections 8.3, 8.4, 14, 15, and 18 through 26, references to the Platform include the Website. **If you only visit the Website** and do not have an account, those Sections are the ones that apply to you; the rest of these Terms apply once you create an account or otherwise use the Platform.
 
-If you download the HeirDock app from Google Play, Google Play's terms also apply to the download. Google is not a party to these Terms and is not responsible for the Platform.
+If you download the HeirDock app from the App Store or Google Play, that store's terms also apply to the download. Apple and Google are not parties to these Terms and are not responsible for the Platform.
 
 We may change these Terms. Revised Terms apply to new accounts from the date they are published here. When we make material changes, we will ask you, if you have an account, to review and agree to the revised Terms in the Platform before you continue using it; until you do, you can still sign out, contact HeirDock Support, and delete your account. If you do not have an account, your continued use of the Services after revised Terms are published constitutes your acceptance of them. If you do not agree with the revised Terms, you must stop using the Services.
 
@@ -35,7 +35,7 @@ You must be at least 18 years of age and have the legal capacity to enter into a
 
 ### 2.2 Account Creation
 
-To use the Platform, you must create an account on the web. Sign-up currently requires an invite code, or an invitation from a household or a Professional. You may sign in with an email address and password, or with your Google account. You can turn on two-step sign-in with an authenticator app (TOTP); Professionals must use it. If you add a verified phone number, we may text you a code to confirm sensitive actions once text messages are available. You agree to provide accurate, current, and complete information and to keep it up to date.
+To use the Platform, you must create an account, on the web or in the HeirDock app. Sign-up currently requires an invite code, or an invitation from a household or a Professional. You may sign in with an email address and password, or with your Google or Apple account. You can turn on two-step sign-in with an authenticator app (TOTP); Professionals must use it. If you add a verified phone number, we may text you a code to confirm sensitive actions once text messages are available. You agree to provide accurate, current, and complete information and to keep it up to date.
 
 ### 2.3 Account Security
 
@@ -323,7 +323,7 @@ You are responsible for reviewing all AI-generated outputs for accuracy. By usin
 
 ### 12.1 Current and Future Integrations
 
-The Platform works with some third-party services ("Integrations"), such as signing in with Google, payments through Stripe, and finding comparable listings on eBay. We may add others. When you use an Integration, data may pass between HeirDock and the third-party service.
+The Platform works with some third-party services ("Integrations"), such as signing in with Google or Apple, payments through Stripe, and finding comparable listings on eBay. We may add others. When you use an Integration, data may pass between HeirDock and the third-party service.
 
 **eBay.** When you look for comparable listings for an item, we send eBay only the search terms for that item (such as its name, make, and model), not your personal information.
 

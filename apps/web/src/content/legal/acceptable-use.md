@@ -1,6 +1,6 @@
 ## Overview
 
-This Acceptable Use Policy ("AUP") governs your use of the HeirDock website, the HeirDock application, and the HeirDock app for Android (together, the "Services"; the application and the app are the "Platform"), operated by HeirDock LLC ("HeirDock," "we," "us," or "our"). Capitalized terms not defined here have the meanings given in our [Terms of Service](/legal/terms). This AUP is incorporated into and forms part of our [Terms of Service](/legal/terms).
+This Acceptable Use Policy ("AUP") governs your use of the HeirDock website, the HeirDock application, and the HeirDock apps for iPhone and Android (together, the "Services"; the application and the app are the "Platform"), operated by HeirDock LLC ("HeirDock," "we," "us," or "our"). Capitalized terms not defined here have the meanings given in our [Terms of Service](/legal/terms). This AUP is incorporated into and forms part of our [Terms of Service](/legal/terms).
 
 By using the Platform, you agree to comply with this AUP. Violation of this AUP may result in suspension or termination of your account.
 

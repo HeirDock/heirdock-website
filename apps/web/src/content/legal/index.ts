@@ -14,9 +14,10 @@
 // or Privacy Policy, since that screen is how those changes reach people.
 //
 // Slugs are public addresses: the app links to /legal/<slug> and
-// /legal/<slug>/in-app, and the Google Play listing registers
+// /legal/<slug>/in-app, the Google Play listing registers
 // heirdock.com/legal/privacy (privacy policy) and
-// heirdock.com/legal/account-deletion (delete-account URL). Never rename one.
+// heirdock.com/legal/account-deletion (delete-account URL), and the App Store
+// listing links heirdock.com/legal/privacy. Never rename one.
 
 export type LegalGroup = "Terms" | "Policies";
 
@@ -35,14 +36,14 @@ export const legalDocuments: LegalDocument[] = [
     title: "Terms of Service",
     summary: "The agreement that covers your use of the HeirDock website and app.",
     group: "Terms",
-    lastUpdated: "2026-10-28",
+    lastUpdated: "2026-12-10",
   },
   {
     slug: "acceptable-use",
     title: "Acceptable Use Policy",
     summary: "What you may and may not do with HeirDock.",
     group: "Terms",
-    lastUpdated: "2026-10-28",
+    lastUpdated: "2026-12-10",
   },
   {
     slug: "dpa",
@@ -56,21 +57,21 @@ export const legalDocuments: LegalDocument[] = [
     title: "Privacy Policy",
     summary: "What we collect on the website and in the app, and how we use and protect it.",
     group: "Policies",
-    lastUpdated: "2026-10-28",
+    lastUpdated: "2026-12-10",
   },
   {
     slug: "cookies",
     title: "Cookie Notice",
     summary: "The few cookies HeirDock uses, and why.",
     group: "Policies",
-    lastUpdated: "2026-10-28",
+    lastUpdated: "2026-12-10",
   },
   {
     slug: "sub-processors",
     title: "Sub-Processors",
     summary: "The service providers that process data on our behalf.",
     group: "Policies",
-    lastUpdated: "2026-10-28",
+    lastUpdated: "2026-12-10",
   },
   {
     slug: "account-deletion",

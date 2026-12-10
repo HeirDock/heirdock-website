@@ -12,7 +12,8 @@ export default function LegalHub() {
           <h1 className="page-header__title">Legal</h1>
           <p className="page-header__subtitle">
             One set of terms and policies covers the HeirDock website, the web
-            app and the HeirDock app for Android. Questions? Write to{" "}
+            app and the HeirDock app for iPhone and Android. Questions? Write
+            to{" "}
             <a href="mailto:legal@heirdock.com">legal@heirdock.com</a>.
           </p>
         </div>

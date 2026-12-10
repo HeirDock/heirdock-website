@@ -1,6 +1,6 @@
 ## Overview
 
-This Cookie Notice explains the cookies and similar technologies HeirDock LLC ("HeirDock," "we," "us," or "our") uses on our website at [heirdock.com](https://heirdock.com) (the "Website"), in the HeirDock web app at [app.heirdock.com](https://app.heirdock.com), and in the HeirDock app for Android. It forms part of our [Privacy Policy](/legal/privacy), and uses the terms defined there.
+This Cookie Notice explains the cookies and similar technologies HeirDock LLC ("HeirDock," "we," "us," or "our") uses on our website at [heirdock.com](https://heirdock.com) (the "Website"), in the HeirDock web app at [app.heirdock.com](https://app.heirdock.com), and in the HeirDock apps for iPhone and Android. It forms part of our [Privacy Policy](/legal/privacy), and uses the terms defined there.
 
 The short version: we use only what HeirDock needs to work. We do not use analytics, advertising, or tracking cookies, so there is nothing to opt in to or out of.
 
@@ -45,15 +45,15 @@ The web app loads its icons from Google Fonts. Google receives your IP address a
 
 ---
 
-## 4. In the HeirDock App for Android
+## 4. In the HeirDock App for iPhone and Android
 
-The app does not use cookies. It keeps your sign-in in your phone's secure storage (the Android Keystore), and keeps photos waiting to upload in its private storage until they are sent. See Sections 1.2 and 1.4 of our [Privacy Policy](/legal/privacy) for what the app collects.
+The app does not use cookies. It keeps your sign-in in your phone's secure storage (the Keychain on iPhone, the Android Keystore on Android), and keeps photos waiting to upload in its private storage until they are sent. See Sections 1.2 and 1.4 of our [Privacy Policy](/legal/privacy) for what the app collects.
 
 ---
 
 ## 5. What We Do Not Use
 
-We do not use analytics cookies, advertising or retargeting pixels, session recording or heatmap tools, or social media tracking cookies on the Website, in the web app, or in the HeirDock app for Android.
+We do not use analytics cookies, advertising or retargeting pixels, session recording or heatmap tools, or social media tracking cookies on the Website, in the web app, or in the HeirDock app for iPhone and Android.
 
 If we ever add a cookie that is not essential, we will update this notice first and, where the law requires, ask for your consent before setting it.
 
