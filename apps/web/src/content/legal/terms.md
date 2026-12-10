@@ -11,7 +11,7 @@ The Website and the Platform together are the "Services." By creating an account
 
 In Sections 8.3, 8.4, 14, 15, and 18 through 26, references to the Platform include the Website. **If you only visit the Website** and do not have an account, those Sections are the ones that apply to you; the rest of these Terms apply once you create an account or otherwise use the Platform.
 
-If you download the HeirDock app from the App Store or Google Play, that store's terms also apply to the download. Apple and Google are not parties to these Terms and are not responsible for the Platform.
+If you download the HeirDock app from the App Store or Google Play, that store's terms also apply to the download. Apple and Google are not parties to these Terms and are not responsible for the Platform. If you download the app from the App Store, Section 25.10 also applies.
 
 We may change these Terms. Revised Terms apply to new accounts from the date they are published here. When we make material changes, we will ask you, if you have an account, to review and agree to the revised Terms in the Platform before you continue using it; until you do, you can still sign out, contact HeirDock Support, and delete your account. If you do not have an account, your continued use of the Services after revised Terms are published constitutes your acceptance of them. If you do not agree with the revised Terms, you must stop using the Services.
 
@@ -573,6 +573,21 @@ The Platform may contain typographical errors, inaccuracies, or omissions. We re
 
 The section headings in these Terms are for convenience only and have no legal or contractual effect.
 
+### 25.10 The HeirDock App from the App Store
+
+This Section applies if you download the HeirDock app from Apple's App Store. Where it conflicts with anything else in these Terms, this Section controls for the app.
+
+- **Agreement with HeirDock only.** These Terms are between you and HeirDock, not Apple. HeirDock, not Apple, is solely responsible for the app and its content. Your use of the app must also follow the Usage Rules in the Apple Media Services Terms and Conditions, and where those rules are stricter than these Terms, they apply.
+- **Your license.** HeirDock gives you a limited, non-transferable license to use the app on Apple-branded products that you own or control, as the Usage Rules permit. Other accounts associated with you may also use it through Family Sharing or volume purchasing.
+- **Maintenance and support.** HeirDock is solely responsible for maintaining and supporting the app, as described in these Terms or as required by law. Apple has no obligation to provide any maintenance or support for the app.
+- **Warranty.** HeirDock is solely responsible for any product warranties, express or implied by law, to the extent they are not effectively disclaimed (see Section 18). If the app fails to conform to an applicable warranty, you may notify Apple, and Apple will refund the purchase price of the app, if any, to you. To the maximum extent permitted by law, Apple has no other warranty obligation for the app, and any other claims, losses, liabilities, damages, costs, or expenses caused by a failure to conform to a warranty are HeirDock's sole responsibility.
+- **Product claims.** HeirDock, not Apple, is responsible for addressing any claims by you or any third party relating to the app or your possession or use of it, including (i) product liability claims; (ii) any claim that the app fails to conform to an applicable legal or regulatory requirement; and (iii) claims under consumer protection, privacy, or similar laws. Nothing in these Terms limits HeirDock's liability to you beyond what applicable law permits.
+- **Intellectual property.** If a third party claims that the app, or your possession and use of it, infringes their intellectual property rights, HeirDock, not Apple, is solely responsible for investigating, defending, settling, and discharging that claim.
+- **Legal compliance.** You represent and warrant that (i) you are not located in a country that is subject to a U.S. Government embargo, or that has been designated by the U.S. Government as a "terrorist supporting" country; and (ii) you are not listed on any U.S. Government list of prohibited or restricted parties.
+- **Contact.** Send questions, complaints, or claims about the app to HeirDock LLC, 500 N. Commercial St., Suite 502DA, Manchester, NH 03101, United States; by phone at [781-342-0011](tel:+17813420011); or by email at [legal@heirdock.com](mailto:legal@heirdock.com).
+- **Third-party terms.** When you use the app, you must comply with any third-party agreements that apply, such as your wireless data service agreement.
+- **Apple as a third-party beneficiary.** Apple and Apple's subsidiaries are third-party beneficiaries of these Terms. When you accept these Terms, Apple will have the right (and will be deemed to have accepted the right) to enforce these Terms against you as a third-party beneficiary.
+
 ---
 
 ## 26. Contact Us
@@ -584,6 +599,8 @@ If you have questions about these Terms, please contact us:
 Suite 502DA
 Manchester, NH 03101
 United States
+
+**Phone:** [781-342-0011](tel:+17813420011)
 
 **Email:** [legal@heirdock.com](mailto:legal@heirdock.com)
 
