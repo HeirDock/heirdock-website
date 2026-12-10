@@ -117,7 +117,7 @@ export const pageMeta: Record<string, PageMeta> = {
   "/legal": {
     title: "HeirDock - Legal",
     description:
-      "HeirDock's terms and policies, one set for the website, the web app and the HeirDock app for Android.",
+      "HeirDock's terms and policies, one set for the website, the web app and the HeirDock app for iPhone and Android.",
   },
 };
 
