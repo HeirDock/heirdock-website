@@ -3,11 +3,11 @@
 This Privacy Policy explains how HeirDock LLC ("HeirDock," "we," "us," or "our") collects, uses, stores, shares, and protects your personal information when you:
 
 - visit our website at [heirdock.com](https://heirdock.com) (the "Website"); or
-- use the HeirDock application at [app.heirdock.com](https://app.heirdock.com), the HeirDock app for Android, and any related services, features, tools, and APIs (collectively, the "Platform").
+- use the HeirDock application at [app.heirdock.com](https://app.heirdock.com), the HeirDock apps for iPhone and Android, and any related services, features, tools, and APIs (collectively, the "Platform").
 
 The Website and the Platform together are the "Services." This Privacy Policy applies to all of the Services. Where a section applies only to the Website or only to the Platform, it says so.
 
-The HeirDock app for Android is published on Google Play by HeirDock LLC. Section 1.4 explains what the app does on your phone.
+The HeirDock app is published by HeirDock LLC on the App Store for iPhone and on Google Play for Android. Section 1.4 explains what the app does on your phone.
 
 When you give a Professional (such as an insurance agent or financial advisor) access to your Household Record, they see what you choose to share, as described in our [Terms of Service](/legal/terms), and their firm's own privacy notice also applies to how it uses that information. For the notes and other records a firm keeps in its HeirDock workspace, we act on the firm's behalf under our [Data Processing Agreement](/legal/dpa).
 
@@ -59,7 +59,7 @@ When you access and use the Platform, we automatically collect the information b
 
 **Device and Technical Data.** Your IP address, browser type and version, operating system, device type, device identifiers, language preferences, and time zone.
 
-**Phone App Data.** If you use the HeirDock app for Android, we also collect an install identifier the app creates for each installation (so you can see and sign out your devices), your phone's model and Android version, the app's version, and a push token if you allow notifications. The app does not use advertising identifiers or third-party analytics.
+**Phone App Data.** If you use the HeirDock app on iPhone or Android, we also collect an install identifier the app creates for each installation (so you can see and sign out your devices), your phone's model and its iOS or Android version, the app's version, and a push token if you allow notifications. The app does not use advertising identifiers or third-party analytics.
 
 **Log Data.** Our servers log each request to the Platform. Our application logs record the web address without its query (the part after "?"), the method, the response status, and the time, and refer to people only by user and household identifiers. Our load balancer also keeps an access log of each request: the full web address, which can include what you typed in a search box, your IP address, and the user agent of your browser or app. Load balancer logs are kept for thirty (30) days. For the Website, our hosting provider (AWS) keeps standard access logs of each page request: your IP address, browser type, the page requested, the referring web address, and the time. Website access logs are kept for up to one (1) year.
 
@@ -71,22 +71,26 @@ When you access and use the Platform, we automatically collect the information b
 
 **Google OAuth.** If you register or sign in using your Google account, we receive your name and email address from Google, as permitted by your Google account settings.
 
+**Sign in with Apple.** If you register or sign in with your Apple account, we receive your name and email address from Apple, as you choose to share them. If you choose Hide My Email, we receive an address Apple creates that forwards our emails to you.
+
 **Stripe.** Stripe may provide us with transaction status, payment confirmation, and limited billing details as described above.
 
 **Future Integrations.** If you connect third-party services (such as insurance providers, financial services, or wealth advisory platforms) through the Platform's integration features, we may receive data from those services as authorized by you. We will update this Privacy Policy to describe specific integrations as they become available.
 
-### 1.4 The HeirDock App for Android
+### 1.4 The HeirDock App for iPhone and Android
 
-This section explains what the app uses on your phone and what it sends to us.
+This section explains what the app uses on your phone and what it sends to us. The app works the same way on iPhone and Android, except where this section says otherwise.
 
 - **Camera and photos.** The app uses the camera only when you take a photo of an Item, a document, a label, or yourself, and your photo library only when you pick photos. Before a photo leaves your phone, the app saves a new copy without its location and other camera details (EXIF data).
 - **Microphone.** The app uses the microphone only while you record a story about an Item. The recording is uploaded to your Household Record.
 - **Documents.** When you add a document, the app sends only the file you pick.
 - **Search.** What you type in a search box is sent to our servers to find results. It can appear in our load balancer logs, which are kept for thirty (30) days (see Section 1.2).
-- **Notifications.** If you allow notifications, the app registers a push token with us. We send notifications through Expo and Google Firebase Cloud Messaging. Notifications on your lock screen never show names, Items, or values. You can turn notifications off by type in the app, or for HeirDock in your phone's settings.
-- **App lock and biometrics.** If you turn on the app lock, your phone checks your fingerprint, face, or PIN. Your biometric data stays on your phone. HeirDock never receives it.
-- **Storage on your phone.** Photos waiting to upload, and Items you are adding, are kept in the app's private storage on your phone, which Android encrypts. They are deleted once they are uploaded, or when you sign out. The app's data is not included in Google cloud backups and is not moved to a new phone.
-- **Crash reports.** When the app crashes or hits an error, it sends a crash report to Sentry, our crash reporting provider. A report contains your user identifier, your phone's model and Android version, the app's version, the screens you opened before the error (by screen type, without names or identifiers), and technical details about the error. Before a report is sent, the app removes names, email addresses, phone numbers, search words, Item details, sign-in tokens, and amounts. Sentry is set not to store IP addresses.
+- **Notifications.** If you allow notifications, the app registers a push token with us. We send notifications through Expo, which passes them to Apple Push Notification service on iPhone and to Google Firebase Cloud Messaging on Android. Notifications on your lock screen never show names, Items, or values. You can turn notifications off by type in the app, or for HeirDock in your phone's settings.
+- **Your sign-in.** The app keeps your sign-in in your phone's secure storage: the Keychain on iPhone, and the Android Keystore on Android. It stays on that phone, is not moved to a new phone, and is removed when you sign out.
+- **Face ID and fingerprint sign-in.** You can choose to sign in to the app with Face ID or Touch ID on iPhone, or with your fingerprint on Android. It is off unless you turn it on, and the app asks you about it once on each phone. Your phone's passcode is not accepted in its place. Your biometric data stays on your phone. HeirDock never receives it.
+- **Vault documents.** The app opens Vault documents in its own viewer, which blocks screenshots and screen recording while a document is open. The viewer keeps a temporary copy on your phone and deletes it when you close the document, leave the app, or sign out. Word documents are the one exception: after a notice, they open in another app on your phone, which may keep its own copy.
+- **Storage on your phone.** Photos waiting to upload, and Items you are adding, are kept in the app's private storage on your phone, which your phone encrypts. They are deleted once they are uploaded, or when you sign out. On Android, they are not included in Google cloud backups and are not moved to a new phone. On iPhone, until they are uploaded, they can be included in your iCloud or computer backup, as other apps' files are.
+- **Crash reports.** When the app crashes or hits an error, it sends a crash report to Sentry, our crash reporting provider. A report contains your user identifier, your phone's model and its iOS or Android version, the app's version, the screens you opened before the error (by screen type, without names or identifiers), and technical details about the error. Before a report is sent, the app removes names, email addresses, phone numbers, search words, Item details, sign-in tokens, and amounts. Sentry is set not to store IP addresses.
 
 ---
 
@@ -128,7 +132,7 @@ When you (as the Account Holder) or a Manager invite Trusted Participants or giv
 
 We share your information with third-party service providers ("Sub-Processors") who help us operate the Platform. These providers are contractually required to use your data only to perform services on our behalf and to protect it in accordance with this Privacy Policy.
 
-For the HeirDock app, these include Expo and Google Firebase Cloud Messaging, which deliver notifications, and Sentry, which receives crash reports. A current list of our Sub-Processors, including the data each processes and their processing locations, is available at our [Sub-Processors page](/legal/sub-processors). We keep that list up to date, and if you ask us to (by emailing [privacy@heirdock.com](mailto:privacy@heirdock.com)), we will tell you about changes at least thirty (30) days before a new Sub-Processor begins processing data.
+For the HeirDock app, these include Expo, Apple Push Notification service, and Google Firebase Cloud Messaging, which deliver notifications, and Sentry, which receives crash reports. A current list of our Sub-Processors, including the data each processes and their processing locations, is available at our [Sub-Processors page](/legal/sub-processors). We keep that list up to date, and if you ask us to (by emailing [privacy@heirdock.com](mailto:privacy@heirdock.com)), we will tell you about changes at least thirty (30) days before a new Sub-Processor begins processing data.
 
 ### 3.3 During Life Event Transitions
 
