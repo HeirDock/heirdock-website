@@ -41,10 +41,21 @@
   transition: color var(--duration-fast) var(--ease-default);
 }
 
-.site-nav__link:hover,
 .site-nav__link--active {
   color: var(--color-primary);
+}
+
+/* Nav links turn blue on hover instead of fading. On a touch screen a
+   tapped link keeps :hover until something else is tapped, so the blue
+   would stay; there, only the active page's link is blue. */
+.site-nav__link:hover {
   opacity: 1;
+}
+
+@media (hover: hover) {
+  .site-nav__link:hover {
+    color: var(--color-primary);
+  }
 }
 
 .site-nav__actions {
