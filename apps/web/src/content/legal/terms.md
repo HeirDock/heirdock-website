@@ -55,15 +55,19 @@ We may also, by agreement, provide a plan at no charge or invoice you for it dir
 
 ### 3.2 Billing, Payment, and Automatic Renewal
 
-Plans are billed annually, in advance, in U.S. dollars. **Your subscription renews automatically each year at the then-current price until you cancel it.** We will email you a reminder with the renewal price about thirty (30) days before each renewal. All payments are processed by our third-party payment processor, Stripe, Inc. ("Stripe"). By subscribing, you authorize us to charge your payment method on file through Stripe for each renewal and for any other fees you agree to.
+Plans are billed annually, in advance, in U.S. dollars. A Household Record in Canada may be billed in Canadian dollars where we offer it, and the price is shown before you pay. **Your subscription renews automatically each year at the then-current price until you cancel it.** We will email you a reminder with the renewal price about thirty (30) days before each renewal. Card payments are processed by our third-party payment processor, Stripe, Inc. ("Stripe"). By subscribing, you authorize us to charge your payment method on file through Stripe for each renewal and for any other fees you agree to.
 
-If you move to a larger plan during a billing year, we charge the difference for the rest of that year.
+If you buy a plan in the HeirDock app on iPhone or Android, Apple or Google Play bills you, in the currency of your store, and renews the plan until you cancel it in the store's own settings. Their terms apply to that payment, and refunds for it are handled by the store.
+
+If you move to a larger plan during a billing year, we charge the difference for the rest of that year. You may move to a smaller plan at any time. It starts at your next renewal. If your Household Record holds more than the smaller plan allows, nothing is removed, and you can add more once there is room.
+
+If a card payment cannot be collected, we let you know in the app and by email, keep your plan, and try your card again up to eight (8) times over two (2) weeks. If it still cannot be collected, your subscription ends and Section 9.5 applies.
 
 You agree to provide current, complete, and accurate billing and payment information.
 
 ### 3.3 Free Trial
 
-New Household Records start with a thirty (30) day free trial. You do not need to add a payment card to try HeirDock. If you have added one when the trial ends, your paid plan begins and your card is charged. If you have not, no charge is made and your Household Record follows Section 9.5.
+New Household Records start with a thirty (30) day free trial. You do not need to add a payment card to try HeirDock, and adding one does not buy a plan. If you choose a plan before the trial ends, you are charged for the year on that day, and the days left in your trial are added to the end of your plan. If the trial ends and you have not chosen a plan, no charge is made and your Household Record follows Section 9.5.
 
 ### 3.4 Price Changes
 
@@ -79,7 +83,7 @@ All fees are non-refundable except where required by applicable law. If you beli
 
 ### 3.7 Taxes
 
-All fees are exclusive of taxes. You are responsible for any applicable sales, use, GST, HST, or similar taxes imposed by any taxing authority on your subscription, other than taxes on HeirDock's net income.
+All fees are exclusive of taxes. For a plan billed in Canadian dollars, we add GST, HST, or provincial sales tax where it applies, on top of the listed price, based on the province or territory you choose before you subscribe. For a plan bought in the app, the store sets and collects any tax. You are responsible for any other applicable sales, use, or similar taxes imposed by any taxing authority on your subscription, other than taxes on HeirDock's net income.
 
 ---
 

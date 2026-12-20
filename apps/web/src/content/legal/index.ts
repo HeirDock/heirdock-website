@@ -71,7 +71,7 @@ export const legalDocuments: LegalDocument[] = [
     title: "Sub-Processors",
     summary: "The service providers that process data on our behalf.",
     group: "Policies",
-    lastUpdated: "2026-12-09",
+    lastUpdated: "2026-12-20",
   },
   {
     slug: "account-deletion",
