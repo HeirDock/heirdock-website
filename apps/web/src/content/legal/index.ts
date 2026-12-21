@@ -57,7 +57,7 @@ export const legalDocuments: LegalDocument[] = [
     title: "Privacy Policy",
     summary: "What we collect on the website and in the app, and how we use and protect it.",
     group: "Policies",
-    lastUpdated: "2026-12-09",
+    lastUpdated: "2026-12-21",
   },
   {
     slug: "cookies",
@@ -71,7 +71,7 @@ export const legalDocuments: LegalDocument[] = [
     title: "Sub-Processors",
     summary: "The service providers that process data on our behalf.",
     group: "Policies",
-    lastUpdated: "2026-12-20",
+    lastUpdated: "2026-12-21",
   },
   {
     slug: "account-deletion",
