@@ -45,7 +45,7 @@ If you only visit the Website, we collect much less: what you submit through a f
 
 **Designations and Life Events.** If you name a Steward, Alternate Steward, Care Steward, or Beneficiary, we collect who they are (as one of the people in your Household Record) and whether they have accepted. If a life event is reported in the Platform, we collect the type of event and any notes. HeirDock Support may ask for documents, such as a death certificate or a Power of Attorney, when handling a life event; what you send them is kept with your support request.
 
-**Payment Information.** When you subscribe to a paid plan, payment is processed by Stripe, Inc. We do not directly collect or store your full card number. Stripe provides us with limited card information: the card brand, the last four digits, and the expiration date. For more information, see [Stripe's Privacy Policy](https://stripe.com/privacy).
+**Payment Information.** When you subscribe to a paid plan on the web, payment is processed by Stripe, Inc. We do not directly collect or store your full card number. Stripe provides us with limited card information: the card brand, the last four digits, and the expiration date. For more information, see [Stripe's Privacy Policy](https://stripe.com/privacy). If you buy a plan in the HeirDock app on iPhone or Android, Apple or Google Play processes the payment instead, and we never receive your card details (see Section 1.3).
 
 **Website Forms.** When you write to us through a Website form, we collect your name, your email address, and your message, plus: on Contact Us, the topic you choose; on Request a Demo, your company, your role, and roughly how many clients you serve; on Request Access, your practice's name and type. You are not required to send a form, but we cannot reply without this information.
 
@@ -74,6 +74,8 @@ When you access and use the Platform, we automatically collect the information b
 **Sign in with Apple.** If you register or sign in with your Apple account, we receive your name and email address from Apple, as you choose to share them. If you choose Hide My Email, we receive an address Apple creates that forwards our emails to you.
 
 **Stripe.** Stripe may provide us with transaction status, payment confirmation, and limited billing details as described above.
+
+**Apple and Google Play.** If you buy a plan in the HeirDock app, Apple (App Store) or Google (Google Play) provides us with purchase and renewal identifiers, plan, price, currency, store country and dates, so we can start your plan and keep it renewed. We never receive card details. For more information, see [Apple's Privacy Policy](https://www.apple.com/legal/privacy/) and [Google's Privacy Policy](https://policies.google.com/privacy).
 
 **Future Integrations.** If you connect third-party services (such as insurance providers, financial services, or wealth advisory platforms) through the Platform's integration features, we may receive data from those services as authorized by you. We will update this Privacy Policy to describe specific integrations as they become available.
 
