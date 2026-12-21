@@ -4,6 +4,6 @@
   "description": "Contact form handler with reCAPTCHA verification and SES delivery",
   "main": "index.js",
   "dependencies": {
-    "@aws-sdk/client-ses": "^3.1185.0"
+    "@aws-sdk/client-ses": "^3.1189.0"
   }
 }
