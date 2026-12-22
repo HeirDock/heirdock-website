@@ -3,6 +3,7 @@ import Layout from "./components/Layout";
 import Home from "./pages/Home";
 import Contact from "./pages/Contact";
 import Security from "./pages/Security";
+import SecurityReport from "./pages/SecurityReport";
 import Faq from "./pages/Faq";
 import About from "./pages/company/About";
 import CustomerFeatures from "./pages/customer/Features";
@@ -28,6 +29,7 @@ export default function App() {
         <Route index element={<Home />} />
         <Route path="contact" element={<Contact />} />
         <Route path="security" element={<Security />} />
+        <Route path="security/report" element={<SecurityReport />} />
         <Route path="faq" element={<Faq />} />
         <Route path="invite" element={<Invite />} />
 

@@ -1,0 +1,5 @@
+Contact: mailto:security@heirdock.com
+Expires: 2027-12-01T00:00:00.000Z
+Preferred-Languages: en
+Canonical: https://heirdock.com/.well-known/security.txt
+Policy: https://heirdock.com/security/report

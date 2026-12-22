@@ -61,7 +61,17 @@ jobs:
           aws s3 sync dist/client/ s3://heirdock-website-${{ inputs.environment }}-frontend \
             --exclude "*.html" \
             --exclude "*.json" \
+            --exclude ".well-known/*" \
             --cache-control "max-age=31536000,public"
+
+      # security.txt needs an explicit charset (sync sends plain text/plain) and
+      # must not be cached for a year: its Expires date gets renewed.
+      - name: Upload security.txt to S3
+        run: |
+          aws s3 cp dist/client/.well-known/security.txt \
+            s3://heirdock-website-${{ inputs.environment }}-frontend/.well-known/security.txt \
+            --content-type "text/plain; charset=utf-8" \
+            --cache-control "no-cache,no-store,must-revalidate"
 
       - name: Deploy HTML files to S3
         run: |
@@ -90,6 +100,7 @@ jobs:
           aws s3 sync dist/client/ s3://heirdock-website-${{ inputs.environment }}-frontend \
             --exclude "*.html" \
             --exclude "*.json" \
+            --exclude ".well-known/*" \
             --cache-control "max-age=31536000,public" \
             --delete
           # Pages no longer built (a removed route) go too, or they stay live.
