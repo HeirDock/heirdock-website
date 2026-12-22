@@ -50,6 +50,11 @@ export const pageMeta: Record<string, PageMeta> = {
       alt: 'HeirDock: "Your data is sensitive. We treat it that way." beside a line drawing of a strongbox',
     },
   },
+  "/security/report": {
+    title: "HeirDock - Report a security problem",
+    description:
+      "If you've found a security problem in HeirDock, please tell us at security@heirdock.com. We read every report.",
+  },
   "/faq": {
     title: "HeirDock - FAQ",
     description:
