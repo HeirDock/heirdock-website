@@ -278,13 +278,13 @@ export const faqAudiences: FaqAudience[] = [
           {
             question: "What happens to my record if I pass away?",
             answer: [
-              "Your Steward contacts HeirDock support, and once we've confirmed the details, they take over managing your record and get a checklist to help with the estate. Everything you've recorded and planned is there for them.",
+              "Your Steward or Alternate Steward reports it in HeirDock and takes over managing your record, with a checklist to help with the estate. We let you know when that happens, so if it was a mistake you can sign in and take your record back. Everything you've recorded and planned is there for them.",
             ],
           },
           {
             question: "What if I can't manage things myself?",
             answer: [
-              "You or your Care Steward can report it in HeirDock, and your Care Steward steps in to manage your record for you. Your Care Steward needs to have accepted the role and have a HeirDock account first. When you're ready, your Care Steward or our support team can return your record to you.",
+              "You or your Care Steward can report it in HeirDock, and your Care Steward steps in to manage your record for you. Your Care Steward needs to have accepted the role and have a HeirDock account first. When you're ready, sign in and take your record back, or your Care Steward can return it to you.",
             ],
           },
         ],
