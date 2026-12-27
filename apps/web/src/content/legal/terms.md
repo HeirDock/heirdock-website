@@ -132,15 +132,15 @@ A designation takes effect only once it has been accepted: either the designee a
 
 ### 5.2 Steward and Alternate Steward
 
-The Account Holder or a Manager may designate one Steward, who will look after the Household Record after the Account Holder's passing, and one Alternate Steward. If the Steward cannot serve, HeirDock Support works with the Alternate Steward. Until Stewardship begins (Section 6), a Steward has no added access and keeps their regular role, if any.
+The Account Holder or a Manager may designate one Steward, who will look after the Household Record after the Account Holder's passing, and one Alternate Steward. Until Stewardship begins (Section 6), a Steward has no added access and keeps their regular role, if any. Choose people you trust: a Steward or Alternate Steward can start Stewardship by reporting your passing, without documents.
 
 ### 5.3 Care Steward
 
 The Account Holder or a Manager may designate one Care Steward, who will look after the Household Record in Care Mode: when the Account Holder cannot manage things themselves, or chooses to hand over for a time.
 
-In Care Mode, the Care Steward becomes a Manager with access to the whole Household Record and acts on the Account Holder's behalf, including for billing: the Care Steward may update the payment method and cancel the subscription. The Account Holder keeps view-only access during Care Mode. The Care Steward cannot change who the Account Holder is, or report the Account Holder's passing. Billing actions and other significant changes the Care Steward makes are recorded in the Household Record's activity log, which the Account Holder can see. If the subscription is canceled, we also email the person who pays for it.
+In Care Mode, the Care Steward becomes a Manager with access to the whole Household Record and acts on the Account Holder's behalf, including for billing: the Care Steward may update the payment method and cancel the subscription. The Account Holder keeps view-only access during Care Mode. The Care Steward cannot change who the Account Holder is, or report the Account Holder's passing unless they are also the Steward or Alternate Steward. Billing actions and other significant changes the Care Steward makes are recorded in the Household Record's activity log, which the Account Holder can see. If the subscription is canceled, we also email the person who pays for it.
 
-Care Mode has no fixed end date. It ends when the Care Steward returns the Household Record to Active, or when HeirDock Support does so at the Account Holder's request. Where Care Mode began because the Account Holder could not manage things themselves, HeirDock may first ask the Account Holder to confirm their identity and that they are able to manage the household again.
+Care Mode has no fixed end date. It ends when the Care Steward returns the Household Record to Active, or when the Account Holder signs in and takes it back.
 
 If a Care Steward resigns, can no longer act, or does not respond to HeirDock Support, HeirDock Support may act for the Household Record, and will let the Account Holder know.
 
@@ -153,23 +153,25 @@ If a Care Steward resigns, can no longer act, or does not respond to HeirDock Su
 Each Household Record is in one of four modes:
 
 - **Active:** The Account Holder manages the Household Record. This is the default mode.
-- **Stewardship:** The Account Holder has passed away. The designated Steward manages the Household Record.
+- **Stewardship:** The Steward or Alternate Steward has reported that the Account Holder has passed away, and manages the Household Record.
 - **Care Mode:** The Account Holder cannot manage things themselves, or has chosen to hand over for a time. The designated Care Steward manages the Household Record.
-- **Archived:** The Household Record is closed and can no longer be changed. A Household Record is archived at the end of Stewardship, or when a subscription has lapsed as described in Section 9.5.
+- **Archived:** The Household Record is closed and can no longer be changed. A Household Record is archived when a subscription has lapsed as described in Section 9.5.
 
 ### 6.2 Reporting a Life Event
 
-The Account Holder or the Care Steward may report in the Platform that the Account Holder can no longer manage the household, or has chosen to hand it over. To tell us that an Account Holder has passed away, please contact HeirDock Support at [legal@heirdock.com](mailto:legal@heirdock.com).
+The Account Holder or the Care Steward may report in the Platform that the Account Holder can no longer manage the household, or has chosen to hand it over. The Steward or the Alternate Steward, once they have accepted, may report in the Platform that the Account Holder has passed away. Whoever reports first manages the Household Record. If neither can act, or no one was named, please contact HeirDock Support at [support@heirdock.com](mailto:support@heirdock.com). We ask for a death certificate and, from a person the Account Holder did not name, court documents that name them. After our review we may give that person access to manage the Household Record.
 
 ### 6.3 Review and Documentation
 
-Care Mode begins as soon as it is reported. HeirDock Support may review it afterwards, may ask for documents (such as a Power of Attorney), and may reverse it. To report a passing, contact HeirDock Support, who may ask you for documents such as a death certificate; Stewardship begins only after HeirDock Support has confirmed the Account Holder's passing. Our review is an administrative process and is not a legal determination of the validity of any document.
+Care Mode and Stewardship begin as soon as they are reported in the Platform. We do not check such a report before it takes effect. HeirDock Support may review it afterwards, and may ask for documents (such as a Power of Attorney or a death certificate). Our review is an administrative process and is not a legal determination of the validity of any document. You may only report a passing if it is true.
 
 ### 6.4 Stewardship
 
 When Stewardship begins, the designated Steward becomes a Manager with access to the whole Household Record. Other Trusted Participants keep their existing access, and Professionals keep their existing consent-based access.
 
-Stewardship is one-way: a Household Record in Stewardship can only move on to Archived. It cannot return to Active.
+We tell the Account Holder by email, and in the Platform, when Stewardship begins. If the report was wrong, the Account Holder can sign in and take the Household Record back. It then returns to Active, and the Steward returns to the access they had before. Changes the Steward made, information they saw or downloaded, and access they gave to others are not reversed automatically; we show the Account Holder what changed.
+
+During Stewardship, the Household Record cannot be archived by its participants, and nothing in it can be deleted. If the Account Holder paid for the subscription by card, we remove that card and the subscription does not renew. If the Account Holder takes the Household Record back, they must enter a payment method again for it to renew. The time already paid remains available, and the Steward may add their own payment method on the web to continue it. If another person pays by card, the subscription renews as before, and the Steward may cancel it on the web. If it was bought through Apple or Google, only the person who pays can cancel it, through that store.
 
 ### 6.5 Care Mode
 

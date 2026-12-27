@@ -43,7 +43,7 @@ If you only visit the Website, we collect much less: what you submit through a f
 - Information about people in your household, including names, relationships, and contact information
 - Collection structures, Beneficiaries, and sharing preferences
 
-**Designations and Life Events.** If you name a Steward, Alternate Steward, Care Steward, or Beneficiary, we collect who they are (as one of the people in your Household Record) and whether they have accepted. If a life event is reported in the Platform, we collect the type of event and any notes. HeirDock Support may ask for documents, such as a death certificate or a Power of Attorney, when handling a life event; what you send them is kept with your support request.
+**Designations and Life Events.** If you name a Steward, Alternate Steward, Care Steward, or Beneficiary, we collect who they are (as one of the people in your Household Record) and whether they have accepted. If a life event is reported in the Platform, we collect the type of event and any notes. HeirDock Support may ask for documents, such as a death certificate or a Power of Attorney, if it reviews a life event; what you send is kept with your support request.
 
 **Payment Information.** When you subscribe to a paid plan on the web, payment is processed by Stripe, Inc. We do not directly collect or store your full card number. Stripe provides us with limited card information: the card brand, the last four digits, and the expiration date. For more information, see [Stripe's Privacy Policy](https://stripe.com/privacy). If you buy a plan in the HeirDock app on iPhone or Android, Apple or Google Play processes the payment instead, and we never receive your card details (see Section 1.3).
 
@@ -259,7 +259,7 @@ Professionals see only what you consent to share with them. If you allow it, an 
 
 ### 6.4 Life Event Access Changes
 
-During life event transitions, access may change as described in our Terms of Service. In summary: during Stewardship, the designated Steward becomes a Manager; during Care Mode, the Care Steward acts as a Manager and the Account Holder's access becomes view-only until Care Mode ends. Other participants keep their existing access.
+During life event transitions, access may change as described in our Terms of Service. In summary: during Stewardship, the designated Steward becomes a Manager; during Care Mode, the Care Steward acts as a Manager and the Account Holder's access becomes view-only until Care Mode ends. Other participants keep their existing access. The Account Holder can end Stewardship by signing in.
 
 ---
 

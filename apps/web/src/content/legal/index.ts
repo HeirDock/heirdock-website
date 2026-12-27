@@ -36,7 +36,7 @@ export const legalDocuments: LegalDocument[] = [
     title: "Terms of Service",
     summary: "The agreement that covers your use of the HeirDock website and app.",
     group: "Terms",
-    lastUpdated: "2026-10-28",
+    lastUpdated: "2026-12-28",
   },
   {
     slug: "acceptable-use",
@@ -57,7 +57,7 @@ export const legalDocuments: LegalDocument[] = [
     title: "Privacy Policy",
     summary: "What we collect on the website and in the app, and how we use and protect it.",
     group: "Policies",
-    lastUpdated: "2026-12-21",
+    lastUpdated: "2026-12-28",
   },
   {
     slug: "cookies",
@@ -78,7 +78,7 @@ export const legalDocuments: LegalDocument[] = [
     title: "Delete Your Account",
     summary: "How to delete your HeirDock account, and what is deleted.",
     group: "Policies",
-    lastUpdated: "2026-10-28",
+    lastUpdated: "2026-12-28",
   },
   {
     slug: "ai-disclosure",

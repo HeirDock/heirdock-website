@@ -16,7 +16,7 @@ You can delete your account for the HeirDock app and HeirDock on the web at any 
 - You have 30 days to change your mind. Sign in during that time and choose **Keep my account**.
 - After 30 days, your account and your personal information are deleted. This can't be undone.
 - If you are the Account Holder of a Household Record that no one else uses, it is deleted with your account. If other people use it, HeirDock support will contact you first to help decide what happens to it.
-- If a household you look after is in Care Mode or Stewardship, please contact HeirDock support and we will help with the next steps.
+- If a household you look after is in Care Mode or Stewardship, please contact HeirDock support and we will help with the next steps. If someone else is looking after your own household, sign in and take it back first.
 - Copies in our backups are deleted within 30 days after your account is deleted.
 
 ---
